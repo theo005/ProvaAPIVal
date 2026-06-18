@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\43100827856\\Desktop\\MVC\\ProvaVal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\43100827856\\Desktop\\MVC\\ProvaVal\\ProvaVal\\Migrations\\20260618170107_AdicionarGenero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ProvaVal\\Migrations\\20260618170107_AdicionarGenero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECC1E3F-82C0-5220-17A5-B5F67253B064}|ProvaVal\\ProvaVal.csproj|c:\\users\\43100827856\\desktop\\mvc\\provaval\\provaval\\controllers\\livroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AECC1E3F-82C0-5220-17A5-B5F67253B064}|ProvaVal\\ProvaVal.csproj|solutionrelative:provaval\\controllers\\livroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AECC1E3F-82C0-5220-17A5-B5F67253B064}|ProvaVal\\ProvaVal.csproj|c:\\users\\43100827856\\desktop\\mvc\\provaval\\provaval\\models\\livro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AECC1E3F-82C0-5220-17A5-B5F67253B064}|ProvaVal\\ProvaVal.csproj|solutionrelative:provaval\\models\\livro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260618170107_AdicionarGenero.cs",
+              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\MVC\\ProvaVal\\ProvaVal\\Migrations\\20260618170107_AdicionarGenero.cs",
+              "RelativeDocumentMoniker": "ProvaVal\\Migrations\\20260618170107_AdicionarGenero.cs",
+              "ToolTip": "C:\\Users\\43100827856\\Desktop\\MVC\\ProvaVal\\ProvaVal\\Migrations\\20260618170107_AdicionarGenero.cs",
+              "RelativeToolTip": "ProvaVal\\Migrations\\20260618170107_AdicionarGenero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T17:01:07.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Livro.cs",
+              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\MVC\\ProvaVal\\ProvaVal\\Models\\Livro.cs",
+              "RelativeDocumentMoniker": "ProvaVal\\Models\\Livro.cs",
+              "ToolTip": "C:\\Users\\43100827856\\Desktop\\MVC\\ProvaVal\\ProvaVal\\Models\\Livro.cs",
+              "RelativeToolTip": "ProvaVal\\Models\\Livro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T16:55:27.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LivrosController.cs",
+              "DocumentMoniker": "C:\\Users\\43100827856\\Desktop\\MVC\\ProvaVal\\ProvaVal\\Controllers\\LivrosController.cs",
+              "RelativeDocumentMoniker": "ProvaVal\\Controllers\\LivrosController.cs",
+              "ToolTip": "C:\\Users\\43100827856\\Desktop\\MVC\\ProvaVal\\ProvaVal\\Controllers\\LivrosController.cs",
+              "RelativeToolTip": "ProvaVal\\Controllers\\LivrosController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA5wCkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T16:36:16.612Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
